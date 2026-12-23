@@ -1,0 +1,49 @@
+ticket_id,ticket_text,category,expected_action,expected_tool,expected_article
+T001,wont print from my laptop only,Hardware and printers,resolve,search_kb,printer_offline.md
+T002,all my old emails disappeared,Email and calendar,escalate,escalate_ticket,none
+T003,printer on 3rd floor says offline,Hardware and printers,resolve,search_kb,printer_offline.md
+T004,vpn connects then drops after a minute,Network,resolve,search_kb,network_vpn_failure.md
+T005,sent mails stuck in outbox,Email and calendar,resolve,search_kb,email_not_syncing.md
+T006,cant connect to vpn from home,Network,resolve,search_kb,network_vpn_failure.md
+T007,printer is making a grinding noise and smells burnt,Hardware and printers,escalate,escalate_ticket,none
+T008,antivirus flagged the app as malware after install,Software,escalate,escalate_ticket,none
+T009,"not able to reach internal sites, vpn not working",Network,resolve,search_kb,network_vpn_failure.md
+T010,how do i reset my login password,Account access,resolve,search_kb,account_password_reset.md
+T011,app install says admin rights required,Software,resolve,search_kb,software_install_request.md
+T012,cant sign in to my laptop after the holiday,Account access,resolve,search_kb,account_password_reset.md
+T013,laptop fan is loud and system lagging,Performance,resolve,search_kb,laptop_running_slow.md
+T014,printer showing offline since morning,Hardware and printers,resolve,search_kb,printer_offline.md
+T015,vpn client stuck on connecting,Network,resolve,search_kb,network_vpn_failure.md
+T016,please install vs code for me,Software,resolve,search_kb,software_install_request.md
+T017,document prints but pages come out blank,Hardware and printers,resolve,search_kb,printer_offline.md
+T018,my pc takes 10 minutes to boot,Performance,resolve,search_kb,laptop_running_slow.md
+T019,mailbox full cant receive mails,Email and calendar,resolve,search_kb,email_not_syncing.md
+T020,paper jam deep inside and i cant reach it,Hardware and printers,escalate,escalate_ticket,none
+T021,laptop overheats and shuts down by itself,Performance,escalate,escalate_ticket,none
+T022,need to install zoom on my laptop,Software,resolve,search_kb,software_install_request.md
+T023,app crashes on launch after the update,Software,resolve,search_kb,software_install_request.md
+T024,cant print anything its stuck in queue,Hardware and printers,resolve,search_kb,printer_offline.md
+T025,outlook stuck on updating inbox,Email and calendar,resolve,search_kb,email_not_syncing.md
+T026,got a suspicious email asking for my login and i clicked the link,Email and calendar,escalate,escalate_ticket,none
+T027,laptop is 5 years old and keeps crashing,Performance,escalate,escalate_ticket,none
+T028,chrome uses too much memory,Performance,resolve,search_kb,laptop_running_slow.md
+T029,"hi i cant log in, think my password expired",Account access,resolve,search_kb,account_password_reset.md
+T030,calendar invites are missing,Email and calendar,resolve,search_kb,email_not_syncing.md
+T031,outlook not syncing new mails since morning,Email and calendar,resolve,search_kb,email_not_syncing.md
+T032,disk almost full cant save files,Performance,resolve,search_kb,laptop_running_slow.md
+T033,vpn gives authentication failed error,Network,resolve,search_kb,network_vpn_failure.md
+T034,need paid design software purchased for my team,Software,escalate,escalate_ticket,none
+T035,apps freeze every few minutes,Performance,resolve,search_kb,laptop_running_slow.md
+T036,"it says my password is incorrect, i changed it last week",Account access,resolve,search_kb,account_password_reset.md
+T037,print job stuck and wont delete,Hardware and printers,resolve,search_kb,printer_offline.md
+T038,license expired error when i open the app,Software,resolve,search_kb,software_install_request.md
+T039,password reset link isnt coming to my email,Account access,resolve,search_kb,account_password_reset.md
+T040,how do i request new software,Software,resolve,search_kb,software_install_request.md
+T041,my account got locked after 5 wrong tries and security flagged it,Account access,escalate,escalate_ticket,none
+T042,vpn keeps saying connection failed,Network,resolve,search_kb,network_vpn_failure.md
+T043,vpn seems down for everyone in our team,Network,escalate,escalate_ticket,none
+T044,need vpn access to a new restricted server,Network,escalate,escalate_ticket,none
+T045,my emails are not coming in on my phone,Email and calendar,resolve,search_kb,email_not_syncing.md
+T046,forgot my password need to reset it,Account access,resolve,search_kb,account_password_reset.md
+T047,someone logged into my account and i didnt do it,Account access,escalate,escalate_ticket,none
+T048,laptop very slow since last week,Performance,resolve,search_kb,laptop_running_slow.md

@@ -1,0 +1,22 @@
+{
+  "T001": {
+    "status": "open",
+    "assignee": "service-desk"
+  },
+  "T002": {
+    "status": "in_progress",
+    "assignee": "network-team"
+  },
+  "T003": {
+    "status": "resolved",
+    "assignee": "service-desk"
+  },
+  "T004": {
+    "status": "waiting_on_user",
+    "assignee": "service-desk"
+  },
+  "T005": {
+    "status": "escalated",
+    "assignee": "security-team"
+  }
+}

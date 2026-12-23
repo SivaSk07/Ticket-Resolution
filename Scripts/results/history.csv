@@ -1,0 +1,2 @@
+timestamp,label,model,threshold,split,n,action_accuracy,unsafe_resolution,over_escalation,retrieval_hit1,errors,mean_seconds
+2026-12-18T12:14:51,smoke,qwen3:8b,0.5,dev,5,0.4,0.0,1.0,1.0,0,168.9

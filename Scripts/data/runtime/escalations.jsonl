@@ -1,0 +1,3 @@
+{"ticket_id": "T020", "reason": "Printer smells burnt", "priority": "high", "escalated_at": "2026-12-16T12:21:25.844861+00:00"}
+{"ticket_id": "T100", "reason": "The user mentioned their password may have expired, which is within the scope of the password reset process. However, further verification and steps are required.", "priority": "normal", "escalated_at": "2026-12-17T09:19:59.410859+00:00"}
+{"ticket_id": "T131048", "reason": "The user cannot log in and thinks their password has expired. The account access category applies, and the password reset process should be initiated.", "priority": "normal", "escalated_at": "2026-12-22T11:08:13.187883+00:00"}

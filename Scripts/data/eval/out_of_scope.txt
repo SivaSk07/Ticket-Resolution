@@ -1,0 +1,14 @@
+cat > data/eval/out_of_scope.txt << 'EOF'
+what is the weather in hyderabad today
+recommend a good movie to watch
+how do i cook biryani
+who won the cricket match yesterday
+write a poem about the ocean
+what is the capital of france
+how to apply for a home loan
+best exercises for back pain
+can you book me a flight to delhi
+translate good morning into spanish
+what is the meaning of life
+tell me a joke
+EOF
