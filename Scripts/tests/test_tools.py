@@ -49,6 +49,7 @@ def test_escalate_rejects_short_reason(log_file):
         tools.escalate_ticket.invoke({"ticket_id": "T010", "reason": "no"})
 
 
+@pytest.mark.integration
 # Needs Ollama running and the index built.
 def test_search_kb_finds_password_article():
     result = tools.search_kb.invoke({"query": "i forgot my password"})

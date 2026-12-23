@@ -1,3 +1,4 @@
+import pytest
 from app.rag import search_articles
 
 CASES = [
@@ -8,7 +9,7 @@ CASES = [
     ("need to install zoom on my laptop", "software_install_request.md"),
 ]
 
-
+@pytest.mark.integration
 def test_correct_article_in_top_3():
     hits = 0
     for query, expected in CASES:
